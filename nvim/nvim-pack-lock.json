@@ -4,6 +4,10 @@
       "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
       "src": "https://github.com/catppuccin/nvim"
     },
+    "nvim-lspconfig": {
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
     "nvim-tree.lua": {
       "rev": "63b7330372413763319678e97cd8fba525d64994",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"

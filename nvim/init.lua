@@ -14,6 +14,7 @@ vim.pack.add({
   { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
   { src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
   { src = 'https://github.com/catppuccin/nvim', name = 'catppuccin' },
+  { src = 'https://github.com/neovim/nvim-lspconfig' },
 })
 
 -- Setup nvim-tree
@@ -35,3 +36,20 @@ vim.cmd.colorscheme("catppuccin-mocha")
 
 -- Keymaps
 vim.keymap.set("n", "<leader>e", ":NvimTreeToggle<CR>", { desc = "Toggle file explorer" })
+
+-- TypeScript 7+ language server; prefers the project's node_modules/.bin/tsc
+vim.lsp.enable("tsc")
+
+-- Native LSP completion
+vim.opt.completeopt = { "menuone", "noselect", "popup" }
+vim.api.nvim_create_autocmd("LspAttach", {
+  callback = function(ev)
+    local client = vim.lsp.get_client_by_id(ev.data.client_id)
+    if client and client:supports_method("textDocument/completion") then
+      vim.lsp.completion.enable(true, client.id, ev.buf, { autotrigger = true })
+    end
+  end,
+})
+
+-- Show diagnostics inline for the cursor's line
+vim.diagnostic.config({ virtual_text = { current_line = true } })

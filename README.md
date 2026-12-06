@@ -22,8 +22,10 @@ Requires NeoVim 0.12+. Built on native `vim.pack`. No external plugin manager.
 | nvim-tree | File explorer |
 | nvim-treesitter | Syntax highlighting |
 | catppuccin | Colorscheme (mocha) |
+| nvim-lspconfig | LSP config for TypeScript 7+ (`tsc`) |
 
 ### Dependencies
 | Dependency | Install |
 |------------|---------|
 | tree-sitter-cli | `brew install tree-sitter-cli` |
+| TypeScript 7+ | Per project: `npm i -D typescript` |
