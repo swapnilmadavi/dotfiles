@@ -22,9 +22,9 @@ require("nvim-tree").setup()
 -- Setup nvim-treesitter
 require("nvim-treesitter").setup()
 
--- Enable treesitter highlighting for our languages
+-- Start Tree-sitter highlighting for these filetypes
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = { "typescript", "javascript", "tsx", "html", "css", "json" },
+  pattern = { "typescript", "typescriptreact", "javascript", "javascriptreact", "html", "css", "json" },
   callback = function()
     vim.treesitter.start()
   end,
