@@ -8,7 +8,7 @@ vim.g.mapleader = " "
 -- Enable 24-bit colour
 vim.opt.termguicolors = true
 
--- Install plugins using vim.pack (NeoVim 0.12+ native, preferred)
+-- Install plugins using vim.pack (Neovim 0.12+ native)
 vim.pack.add({
   { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
   { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
@@ -17,10 +17,10 @@ vim.pack.add({
   { src = 'https://github.com/neovim/nvim-lspconfig' },
 })
 
--- Setup nvim-tree
+-- Set up nvim-tree
 require("nvim-tree").setup()
 
--- Setup nvim-treesitter
+-- Set up nvim-treesitter
 require("nvim-treesitter").setup()
 
 -- Start Tree-sitter highlighting for these filetypes
