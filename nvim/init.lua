@@ -8,6 +8,9 @@ vim.g.mapleader = " "
 -- Enable 24-bit colour
 vim.opt.termguicolors = true
 
+-- Show absolute line numbers
+vim.opt.number = true
+
 -- Install plugins using vim.pack (Neovim 0.12+ native)
 vim.pack.add({
   { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
